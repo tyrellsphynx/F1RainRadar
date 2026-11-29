@@ -279,6 +279,46 @@
           "code": 0
         }
       }
+    },
+    {
+      "fetchedAt": "2026-11-29T19:24:49.303Z",
+      "sessions": {
+        "FP1": {
+          "rainChance": 6,
+          "precipMm": 0,
+          "tempC": 29.9,
+          "windKmh": 14.9,
+          "code": 0
+        },
+        "FP2": {
+          "rainChance": 1,
+          "precipMm": 0,
+          "tempC": 26.8,
+          "windKmh": 12.1,
+          "code": 0
+        },
+        "FP3": {
+          "rainChance": 6,
+          "precipMm": 0,
+          "tempC": 27,
+          "windKmh": 14.5,
+          "code": 3
+        },
+        "Q": {
+          "rainChance": 3,
+          "precipMm": 0,
+          "tempC": 25.1,
+          "windKmh": 8.1,
+          "code": 2
+        },
+        "Race": {
+          "rainChance": 0,
+          "precipMm": 0,
+          "tempC": 26.7,
+          "windKmh": 11.1,
+          "code": 0
+        }
+      }
     }
   ]
 }

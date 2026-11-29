@@ -5016,6 +5016,15 @@
       "start": "2026-11-22T04:00:00.000Z",
       "startAssumed": false,
       "modelledPrecipMm": 0
+    },
+    {
+      "season": 2026,
+      "round": 22,
+      "raceName": "Qatar Grand Prix",
+      "circuitId": "losail",
+      "start": "2026-11-29T16:00:00.000Z",
+      "startAssumed": false,
+      "modelledPrecipMm": null
     }
   ]
 }
