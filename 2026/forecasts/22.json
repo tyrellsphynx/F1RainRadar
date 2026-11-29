@@ -901,6 +901,18 @@
           "code": 3
         }
       }
+    },
+    {
+      "fetchedAt": "2026-11-29T10:40:33.418Z",
+      "sessions": {
+        "Race": {
+          "rainChance": 0,
+          "precipMm": 0,
+          "tempC": 24.3,
+          "windKmh": 4,
+          "code": 3
+        }
+      }
     }
   ]
 }
