@@ -1,5 +1,5 @@
 {
-  "lastDailySync": "2026-12-02T17:34:08.344Z",
+  "lastDailySync": "2026-12-03T19:39:03.098Z",
   "seasons": [
     2023,
     2024,
@@ -12,6 +12,6 @@
       "season": 2026,
       "round": 23
     },
-    "radarActive": false
+    "radarActive": true
   }
 }
