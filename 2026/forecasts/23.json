@@ -644,6 +644,25 @@
           "code": 0
         }
       }
+    },
+    {
+      "fetchedAt": "2026-12-05T12:14:22.163Z",
+      "sessions": {
+        "Q": {
+          "rainChance": 0,
+          "precipMm": 0,
+          "tempC": 23.7,
+          "windKmh": 9.8,
+          "code": 0
+        },
+        "Race": {
+          "rainChance": 0,
+          "precipMm": 0,
+          "tempC": 24.3,
+          "windKmh": 7,
+          "code": 0
+        }
+      }
     }
   ]
 }
