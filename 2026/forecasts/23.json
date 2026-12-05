@@ -618,6 +618,32 @@
           "code": 0
         }
       }
+    },
+    {
+      "fetchedAt": "2026-12-05T02:31:08.520Z",
+      "sessions": {
+        "FP3": {
+          "rainChance": 0,
+          "precipMm": 0,
+          "tempC": 26,
+          "windKmh": 19.9,
+          "code": 0
+        },
+        "Q": {
+          "rainChance": 0,
+          "precipMm": 0,
+          "tempC": 23.5,
+          "windKmh": 8.8,
+          "code": 0
+        },
+        "Race": {
+          "rainChance": 0,
+          "precipMm": 0,
+          "tempC": 24.2,
+          "windKmh": 7.7,
+          "code": 0
+        }
+      }
     }
   ]
 }
