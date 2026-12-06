@@ -4,7 +4,7 @@
   "drivers": [
     {
       "position": 1,
-      "points": 427,
+      "points": 442,
       "wins": 10,
       "code": "ANT",
       "name": "Andrea Kimi Antonelli",
@@ -12,15 +12,15 @@
     },
     {
       "position": 2,
-      "points": 316,
-      "wins": 4,
+      "points": 341,
+      "wins": 5,
       "code": "VER",
       "name": "Max Verstappen",
       "team": "Red Bull"
     },
     {
       "position": 3,
-      "points": 282,
+      "points": 292,
       "wins": 3,
       "code": "RUS",
       "name": "George Russell",
@@ -28,23 +28,23 @@
     },
     {
       "position": 4,
-      "points": 275,
-      "wins": 1,
-      "code": "HAM",
-      "name": "Lewis Hamilton",
-      "team": "Ferrari"
-    },
-    {
-      "position": 5,
-      "points": 274,
+      "points": 286,
       "wins": 3,
       "code": "NOR",
       "name": "Lando Norris",
       "team": "McLaren"
     },
     {
+      "position": 5,
+      "points": 283,
+      "wins": 1,
+      "code": "HAM",
+      "name": "Lewis Hamilton",
+      "team": "Ferrari"
+    },
+    {
       "position": 6,
-      "points": 256,
+      "points": 262,
       "wins": 1,
       "code": "LEC",
       "name": "Charles Leclerc",
@@ -52,7 +52,7 @@
     },
     {
       "position": 7,
-      "points": 182,
+      "points": 200,
       "wins": 0,
       "code": "PIA",
       "name": "Oscar Piastri",
@@ -60,7 +60,7 @@
     },
     {
       "position": 8,
-      "points": 126,
+      "points": 130,
       "wins": 0,
       "code": "HAD",
       "name": "Isack Hadjar",
@@ -76,7 +76,7 @@
     },
     {
       "position": 10,
-      "points": 52,
+      "points": 54,
       "wins": 0,
       "code": "GAS",
       "name": "Pierre Gasly",
@@ -100,7 +100,7 @@
     },
     {
       "position": 13,
-      "points": 23,
+      "points": 24,
       "wins": 0,
       "code": "BEA",
       "name": "Oliver Bearman",
@@ -206,27 +206,27 @@
   "constructors": [
     {
       "position": 1,
-      "points": 709,
+      "points": 734,
       "wins": 13,
       "name": "Mercedes"
     },
     {
       "position": 2,
-      "points": 531,
+      "points": 545,
       "wins": 2,
       "name": "Ferrari"
     },
     {
       "position": 3,
-      "points": 456,
-      "wins": 4,
-      "name": "Red Bull"
+      "points": 486,
+      "wins": 3,
+      "name": "McLaren"
     },
     {
       "position": 4,
-      "points": 456,
-      "wins": 3,
-      "name": "McLaren"
+      "points": 485,
+      "wins": 5,
+      "name": "Red Bull"
     },
     {
       "position": 5,
@@ -236,13 +236,13 @@
     },
     {
       "position": 6,
-      "points": 87,
+      "points": 89,
       "wins": 0,
       "name": "Alpine F1 Team"
     },
     {
       "position": 7,
-      "points": 31,
+      "points": 32,
       "wins": 0,
       "name": "Haas F1 Team"
     },
