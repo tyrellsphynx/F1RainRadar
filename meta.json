@@ -7,11 +7,8 @@
     2026
   ],
   "siteState": {
-    "mode": "race",
-    "featured": {
-      "season": 2026,
-      "round": 23
-    },
-    "radarActive": true
+    "mode": "offseason",
+    "featured": null,
+    "radarActive": false
   }
 }
