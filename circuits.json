@@ -11,7 +11,7 @@
       "radarCoverage": {
         "level": "full",
         "fraction": 1,
-        "checkedAt": "2026-11-17T18:38:19.730Z"
+        "checkedAt": "2026-12-18T12:59:36.028Z"
       },
       "outline": [
         [
@@ -611,7 +611,7 @@
       "radarCoverage": {
         "level": "full",
         "fraction": 1,
-        "checkedAt": "2026-11-17T18:38:20.165Z"
+        "checkedAt": "2026-12-18T12:59:36.370Z"
       },
       "outline": [
         [
@@ -1311,7 +1311,7 @@
       "radarCoverage": {
         "level": "full",
         "fraction": 1,
-        "checkedAt": "2026-11-17T18:38:20.869Z"
+        "checkedAt": "2026-12-18T12:59:37.059Z"
       },
       "outline": [
         [
@@ -1703,7 +1703,7 @@
       "radarCoverage": {
         "level": "none",
         "fraction": 0,
-        "checkedAt": "2026-11-17T18:38:21.568Z"
+        "checkedAt": "2026-12-18T12:59:37.757Z"
       },
       "outline": [
         [
@@ -2063,7 +2063,7 @@
       "radarCoverage": {
         "level": "full",
         "fraction": 1,
-        "checkedAt": "2026-11-17T18:38:22.274Z"
+        "checkedAt": "2026-12-18T12:59:38.462Z"
       },
       "outline": [
         [
@@ -2679,7 +2679,7 @@
       "radarCoverage": {
         "level": "full",
         "fraction": 1,
-        "checkedAt": "2026-11-17T18:38:22.976Z"
+        "checkedAt": "2026-12-18T12:59:39.166Z"
       },
       "outline": [
         [
@@ -3259,7 +3259,7 @@
       "radarCoverage": {
         "level": "full",
         "fraction": 1,
-        "checkedAt": "2026-11-17T18:38:23.673Z"
+        "checkedAt": "2026-12-18T12:59:39.862Z"
       },
       "outline": [
         [
@@ -3611,7 +3611,7 @@
       "radarCoverage": {
         "level": "full",
         "fraction": 0.999,
-        "checkedAt": "2026-11-17T18:38:24.377Z"
+        "checkedAt": "2026-12-18T12:59:40.564Z"
       },
       "outline": [
         [
@@ -4311,7 +4311,7 @@
       "radarCoverage": {
         "level": "full",
         "fraction": 1,
-        "checkedAt": "2026-11-17T18:38:25.073Z"
+        "checkedAt": "2026-12-18T12:59:41.258Z"
       },
       "outline": [
         [
@@ -4935,7 +4935,7 @@
       "radarCoverage": {
         "level": "full",
         "fraction": 1,
-        "checkedAt": "2026-11-17T18:38:25.773Z"
+        "checkedAt": "2026-12-18T12:59:41.957Z"
       },
       "outline": [
         [
@@ -5379,7 +5379,7 @@
       "radarCoverage": {
         "level": "full",
         "fraction": 1,
-        "checkedAt": "2026-11-17T18:38:26.469Z"
+        "checkedAt": "2026-12-18T12:59:42.655Z"
       },
       "outline": [
         [
@@ -5859,7 +5859,7 @@
       "radarCoverage": {
         "level": "full",
         "fraction": 1,
-        "checkedAt": "2026-11-17T18:38:27.165Z"
+        "checkedAt": "2026-12-18T12:59:43.368Z"
       },
       "outline": [
         [
@@ -6339,7 +6339,7 @@
       "radarCoverage": {
         "level": "full",
         "fraction": 1,
-        "checkedAt": "2026-11-17T18:38:27.874Z"
+        "checkedAt": "2026-12-18T12:59:44.059Z"
       },
       "outline": [
         [
@@ -6767,7 +6767,7 @@
       "radarCoverage": {
         "level": "full",
         "fraction": 0.998,
-        "checkedAt": "2026-11-17T18:38:28.574Z"
+        "checkedAt": "2026-12-18T12:59:44.763Z"
       },
       "outline": [
         [
@@ -7423,7 +7423,7 @@
       "radarCoverage": {
         "level": "full",
         "fraction": 1,
-        "checkedAt": "2026-11-17T18:38:29.264Z"
+        "checkedAt": "2026-12-18T12:59:45.464Z"
       },
       "outline": [
         [
@@ -7939,7 +7939,7 @@
       "radarCoverage": {
         "level": "full",
         "fraction": 1,
-        "checkedAt": "2026-11-17T18:38:29.965Z"
+        "checkedAt": "2026-12-18T12:59:46.169Z"
       },
       "outline": [
         [
@@ -8279,7 +8279,7 @@
       "radarCoverage": {
         "level": "full",
         "fraction": 1,
-        "checkedAt": "2026-11-17T18:38:30.668Z"
+        "checkedAt": "2026-12-18T12:59:46.860Z"
       },
       "outline": [
         [
@@ -8699,7 +8699,7 @@
       "radarCoverage": {
         "level": "full",
         "fraction": 0.998,
-        "checkedAt": "2026-11-17T18:38:31.368Z"
+        "checkedAt": "2026-12-18T12:59:47.563Z"
       },
       "outline": [
         [
@@ -9131,7 +9131,7 @@
       "radarCoverage": {
         "level": "full",
         "fraction": 1,
-        "checkedAt": "2026-11-17T18:38:32.075Z"
+        "checkedAt": "2026-12-18T12:59:48.267Z"
       },
       "outline": [
         [
@@ -9711,7 +9711,7 @@
       "radarCoverage": {
         "level": "full",
         "fraction": 0.995,
-        "checkedAt": "2026-11-17T18:38:32.783Z"
+        "checkedAt": "2026-12-18T12:59:48.958Z"
       },
       "outline": [
         [
@@ -10267,7 +10267,7 @@
       "radarCoverage": {
         "level": "full",
         "fraction": 1,
-        "checkedAt": "2026-11-17T18:38:33.471Z"
+        "checkedAt": "2026-12-18T12:59:49.664Z"
       },
       "outline": [
         [
@@ -10895,7 +10895,7 @@
       "radarCoverage": {
         "level": "full",
         "fraction": 1,
-        "checkedAt": "2026-11-17T18:38:34.168Z"
+        "checkedAt": "2026-12-18T12:59:50.358Z"
       },
       "outline": [
         [
@@ -11599,7 +11599,7 @@
       "radarCoverage": {
         "level": "full",
         "fraction": 1,
-        "checkedAt": "2026-11-17T18:38:34.882Z"
+        "checkedAt": "2026-12-18T12:59:51.066Z"
       },
       "outline": [
         [
@@ -12015,7 +12015,7 @@
       "radarCoverage": {
         "level": "full",
         "fraction": 1,
-        "checkedAt": "2026-11-17T18:38:35.565Z"
+        "checkedAt": "2026-12-18T12:59:51.764Z"
       },
       "outline": [
         [
@@ -12439,7 +12439,7 @@
       "radarCoverage": {
         "level": "partial",
         "fraction": 0.86,
-        "checkedAt": "2026-11-17T18:38:36.269Z"
+        "checkedAt": "2026-12-18T12:59:52.461Z"
       },
       "outline": [
         [
@@ -12987,7 +12987,7 @@
       "radarCoverage": {
         "level": "full",
         "fraction": 1,
-        "checkedAt": "2026-11-17T18:38:36.972Z"
+        "checkedAt": "2026-12-18T12:59:53.158Z"
       },
       "outline": [
         [
