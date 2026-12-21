@@ -1,0 +1,14 @@
+changelog:
+  categories:
+    - title: Features
+      labels:
+        - enhancement
+    - title: Bugfixes
+      labels:
+        - bug
+    - title: Onderhoud
+      labels:
+        - chore
+    - title: Overig
+      labels:
+        - "*"
